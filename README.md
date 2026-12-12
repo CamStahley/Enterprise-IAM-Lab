@@ -9,7 +9,7 @@ The objective was to simulate an enterprise environment and practice managing em
  Technologies Used
 
 - Microsoft Entra ID (Free)
-- Role-Based Access Control (RBAC)
+- Role-Based Access Control (RBAC) concepts
 - Security Groups
 - Microsoft Entra Directory Roles
 - Identity Lifecycle Management
@@ -43,6 +43,7 @@ This exercise demonstrated centralized identity organization and group membershi
 Implemented administrative role separation using Microsoft Entra built-in directory roles.
 
 | Employee | Assigned Role |
+|---|---|
 | James Carter | User Administrator |
 | Michael Brooks | Groups Administrator |
 | David Wilson | Standard User |
@@ -76,6 +77,7 @@ This exercise demonstrated a basic identity lifecycle change (Mover process).
 Tested the assigned administrative roles using separate employee accounts.
 
 | Account | Expected Access | Test Result |
+|---|---|---|
 | James Carter | User administration | Passed |
 | Michael Brooks | Group administration | Passed |
 | David Wilson | Standard user | Passed |
@@ -87,12 +89,43 @@ All three permission tests produced the expected results.
 - Microsoft Entra ID administration
 - User provisioning
 - Security group management
-- Role-Based Access Control (RBAC)
 - Directory role assignment
 - Least privilege principles
 - Identity lifecycle management
 - Access auditing
 - Administrative permission validation
+
+ 8. Project Screenshots
+
+ Entra Environment
+![Entra Overview](Screenshots/01-Entra-Overview.png)
+
+ Employee Directory
+![Employee Directory](Screenshots/02-Employee-Directory.png)
+
+ Departmental Security Groups
+![Departmental Groups](Screenshots/03-Departmental-Groups.png)
+
+ IT Group Membership
+![IT Members](Screenshots/04-SG-IT-Members.png)
+
+ HR Group Membership
+![HR Members](Screenshots/05-SG-HR-Members.png)
+
+ Finance Group Membership
+![Finance Members](Screenshots/06-SG-Finance-Members.png)
+
+ Sales Group Membership
+![Sales Members](Screenshots/07-SG-Sales-Members.png)
+
+ User Administrator Assignment
+![User Administrator](Screenshots/08-User-Administrator.png)
+
+ Groups Administrator Assignment
+![Groups Administrator](Screenshots/09-Groups-Administrator.png)
+
+ Employee Department Transfer
+![Department Transfer](Screenshots/10-Sarah-Department-Transfer.png)
 
  Project Outcome
 
